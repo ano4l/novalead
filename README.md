@@ -53,7 +53,7 @@ This repository is structured so Vercel can deploy it directly from the repo roo
 - Existing product, service, work and legal routes remain accessible.
 - English and Portuguese copy uses `lib/i18n.ts` and the existing language provider.
 
-The LawOS video and poster are served from `public/`. Ferreira's is labelled built/launching soon; no measured results are claimed. RiskOS and AuditOS are labelled in development. Unprovided dashboard screenshots, pipeline descriptions and current-project details are omitted.
+The LawOS video and poster are served from `public/`. Ferreira's is labelled built/launching soon; no measured results are claimed. RiskOS and AuditOS are labelled Roadmap. Unprovided dashboard screenshots, pipeline descriptions and current-project details are omitted.
 
 ## Audit requests and analytics
 

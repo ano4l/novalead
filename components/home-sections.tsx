@@ -42,8 +42,8 @@ export function HomeSections() {
               <p className="mt-5 text-lg leading-8 text-white/85">Market research, compliance and risk intelligence for institutions and businesses.</p>
               <div className="brief-product-list mt-8">
                 <div><span>LawOS</span><span className="brief-tag brief-tag-live">Live demo</span></div>
-                <div><span>RiskOS</span><span className="brief-tag brief-tag-dark">In development</span></div>
-                <div><span>AuditOS</span><span className="brief-tag brief-tag-dark">In development</span></div>
+                <div><span>RiskOS</span><span className="brief-tag brief-tag-dark">Roadmap</span></div>
+                <div><span>AuditOS</span><span className="brief-tag brief-tag-dark">Roadmap</span></div>
               </div>
               <Link href="/nova-intelligence" className="brief-text-link mt-auto pt-9 text-white">Explore Nova Intelligence <ArrowRight aria-hidden="true" /></Link>
             </article>

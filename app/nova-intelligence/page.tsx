@@ -34,9 +34,9 @@ export default function NovaIntelligencePage() {
       <section id="pipeline" className="brief-section bg-white">
         <div className="brief-container">
           <div className="grid gap-7 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
-            <div><p className="brief-eyebrow">Product pipeline</p><h2 className="brief-heading">What comes next.</h2></div>
+            <div><p className="brief-eyebrow">Product pipeline</p><h2 className="brief-heading">Roadmap</h2></div>
             <div className="grid gap-4 sm:grid-cols-2">
-              {["RiskOS", "AuditOS"].map((name, index) => <article className="brief-pipeline-card" key={name}><span className="brief-step-number">0{index + 2}</span><h3 className="brief-card-title !mt-8">{name}</h3><span className="brief-tag brief-tag-development mt-5">In development</span></article>)}
+              {["RiskOS", "AuditOS"].map((name, index) => <article className="brief-pipeline-card" key={name}><span className="brief-step-number">0{index + 2}</span><h3 className="brief-card-title !mt-8">{name}</h3><span className="brief-tag brief-tag-development mt-5">Roadmap</span></article>)}
             </div>
           </div>
         </div>

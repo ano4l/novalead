@@ -675,6 +675,12 @@ section[id], article[id] { scroll-margin-top: 120px; }
 .brief-cta-section h2 { font-family: "Poppins", sans-serif; letter-spacing: -.03em; }
 .brief-capability { border-top: 1px solid #C9CFDF; padding-block: 24px 32px; }
 .lawos-demo { overflow: hidden; border: 1px solid #DDE1EC; border-radius: 22px; box-shadow: 0 18px 50px #0A24630c; }
+.lawos-workflow { border-radius: 22px; background: #0A2463; color: #fff; padding: clamp(24px, 4vw, 48px); }
+.lawos-workflow .brief-eyebrow, .lawos-workflow .brief-step-number { color: #FF8A94; }
+.lawos-workflow .brief-heading, .lawos-workflow .brief-card-title { color: #fff; }
+.lawos-workflow .brief-copy { color: #E3ECFF; }
+.lawos-workflow-card { min-width: 0; border: 1px solid #ffffff35; border-radius: 16px; padding: clamp(18px, 2.4vw, 28px); }
+.lawos-workflow-step { background: #ffffff0d; }
 .brief-orbit-panel { overflow: hidden; border: 1px solid #DDE1EC; border-radius: 22px; background: #fff; }
 .brief-orbit-panel .bizstack-orbit { min-height: 330px; border-radius: 0; }
 .brief-case-study { border-top: 3px solid #0A2463; }
